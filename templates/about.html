@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Task Manager</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 40px;
+        }
+
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+
+        p {
+            color: #666;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .back-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background: #667eea;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .back-link:hover {
+            background: #764ba2;
+        }
+
+        .tech-stack {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .tech-stack h3 {
+            color: #333;
+            margin-bottom: 10px;
+        }
+
+        .tech-stack ul {
+            margin-left: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📖 About This Application</h1>
+
+        <p>
+            This is a simple Task Manager application built with Flask to demonstrate
+            CI/CD (Continuous Integration/Continuous Deployment) concepts with Jenkins.
+        </p>
+
+        <div class="tech-stack">
+            <h3>🛠️ Technology Stack</h3>
+            <ul>
+                <li>Python 3.x</li>
+                <li>Flask (Web Framework)</li>
+                <li>Pytest (Testing)</li>
+                <li>UV (Package Manager)</li>
+            </ul>
+        </div>
+
+        <p>
+            <strong>Purpose:</strong> This app serves as a learning tool to understand
+            how automated deployments work. Instead of manually deploying code every time
+            you make changes, Jenkins will automatically test and deploy this application.
+        </p>
+
+        <p>
+            <strong>Features:</strong>
+        </p>
+        <ul style="margin-left: 40px; color: #666; line-height: 1.8;">
+            <li>✅ RESTful API endpoints</li>
+            <li>✅ Health check endpoint for monitoring</li>
+            <li>✅ Simple task management interface</li>
+            <li>✅ Ready for automated testing</li>
+            <li>✅ Designed for CI/CD pipelines</li>
+        </ul>
+
+        <a href="/" class="back-link">← Back to Tasks</a>
+    </div>
+</body>
+</html>
